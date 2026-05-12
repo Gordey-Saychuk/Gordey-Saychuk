@@ -6,6 +6,12 @@ I build high-load React & Next.js applications with focus on architecture, perfo
 
 ---
 
+## Stack
+
+![skills](https://skills.sh/api/icons?i=react,nextjs,ts,zustand,redux,docker,graphql,nodejs,tailwind)
+
+---
+
 ## Core Stack
 
 - React
