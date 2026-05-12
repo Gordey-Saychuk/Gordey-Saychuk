@@ -1,68 +1,79 @@
 # Gordey Saychuk
 
-Frontend Engineer specializing in AI, FinTech and scalable web applications.
+Frontend Engineer building scalable web systems with focus on architecture, performance, and real-time applications.
 
-I build high-load React & Next.js applications with focus on architecture, performance and real-time systems.
+I design and develop production-grade React & Next.js systems with emphasis on maintainability, scalability, and system-level thinking.
 
 ---
 
 ## Stack
 
-![skills](https://skills.sh/api/icons?i=react,nextjs,ts,zustand,redux,docker,graphql,nodejs,tailwind)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30"/>
+</p>
 
 ---
 
-## Core Stack
+## Core Expertise
 
-- React
-- Next.js
-- TypeScript
-- Zustand
-- Redux Toolkit
-- React Query
-- GraphQL
-- Node.js
-- TailwindCSS
-- Docker
+- React / Next.js (App Router, SSR, ISR)
+- TypeScript at scale
+- State management (Zustand, Redux Toolkit)
+- Data layer (React Query, GraphQL)
+- Node.js backend integration
+- Dockerized environments
 
 ---
 
-## Architecture & Engineering
+## Architecture & Systems
 
 - Feature-Sliced Design (FSD)
-- SSR / CSR / SSG
+- SSR / CSR / SSG strategies
+- Performance optimization (Core Web Vitals)
+- Real-time systems (WebSocket / SSE)
 - CI/CD pipelines
-- Performance optimization
-- Realtime systems (WebSocket / SSE)
-- Scalable frontend architecture
-- AI integrations
-- Design systems & Storybook
+- Scalable frontend architectures
+- AI integrations in production systems
+- Design systems (Storybook)
 
 ---
 
-## Featured Projects
+## Focus Areas
+
+- AI-powered applications
+- Real-time frontend systems
+- Scalable frontend architecture
+- Performance engineering
+- Next.js production systems
+
+---
+
+## Selected Projects
 
 ### AI SaaS Platform
-AI platform with 100k+ monthly users.
-Integrated 15+ AI models with realtime image/video generation.
+High-scale AI platform with multi-model integration and real-time generation pipelines.
 
-### FinTech Platform
-International payment and currency exchange platform with realtime transactions.
+### FinTech System
+Transaction-heavy platform with real-time updates and strict consistency requirements.
 
-### AI Medical System
-MedTech platform with AI doctor assistant for diabetes treatment and monitoring.
-
----
-
-## Achievements
-
-- Built realtime AI generation systems
-- Designed scalable FSD architecture for multiple products
-- Optimized frontend performance and reduced loading time by ~1.5s
-- Built CI/CD pipelines from scratch
+### MedTech AI Assistant
+AI-based diagnostic assistant for healthcare workflows.
 
 ---
 
-## Contacts
+## Engineering Highlights
+
+- Built real-time systems with WebSocket architecture
+- Designed modular FSD-based frontend architecture
+- Reduced frontend load times through performance profiling and optimization
+- Built CI/CD pipelines for multiple production environments
+
+---
+
+## Contact
 
 Telegram: @gordey_dev
