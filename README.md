@@ -29,6 +29,14 @@ I design and develop production-grade React & Next.js systems with emphasis on m
 
 ---
 
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gordey-Saychuk&show_icons=true&theme=transparent&hide_rank=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gordey-Saychuk&layout=compact&theme=transparent)
+
+---
+
 ## Architecture & Systems
 
 - Feature-Sliced Design (FSD)
@@ -55,22 +63,24 @@ I design and develop production-grade React & Next.js systems with emphasis on m
 ## Selected Projects
 
 ### AI SaaS Platform
-High-scale AI platform with multi-model integration and real-time generation pipelines.
+High-scale AI platform with multi-model integration and real-time generation pipelines. Supports 100k+ monthly users with WebSocket-based streaming and AI orchestration layer.
 
 ### FinTech System
-Transaction-heavy platform with real-time updates and strict consistency requirements.
+Transaction-heavy platform for international payments and currency exchange with strict consistency requirements and real-time updates.
 
 ### MedTech AI Assistant
-AI-based diagnostic assistant for healthcare workflows.
+AI-based diagnostic assistant for healthcare workflows focused on diabetes monitoring and decision support systems.
 
 ---
 
 ## Engineering Highlights
 
-- Built real-time systems with WebSocket architecture
-- Designed modular FSD-based frontend architecture
-- Reduced frontend load times through performance profiling and optimization
-- Built CI/CD pipelines for multiple production environments
+- Built real-time systems with WebSocket and SSE architecture
+- Designed modular Feature-Sliced Design (FSD) frontend architecture across multiple products
+- Improved frontend performance through profiling, memoization, and virtualization strategies
+- Reduced load times by ~1.5s and increased Lighthouse performance score by +18
+- Built CI/CD pipelines with Dockerized deployment across production environments
+- Introduced SSR/SSG migration strategy with Next.js improving SEO and traffic
 
 ---
 
