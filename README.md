@@ -29,14 +29,6 @@ I design and develop production-grade React & Next.js systems with emphasis on m
 
 ---
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gordey-Saychuk&show_icons=true&theme=transparent&hide_rank=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gordey-Saychuk&layout=compact&theme=transparent)
-
----
-
 ## Architecture & Systems
 
 - Feature-Sliced Design (FSD)
